@@ -1,5 +1,34 @@
 [
  {
+  "key": "jv-1634806",
+  "source": "jobvision",
+  "id": "1634806",
+  "title": "برنامه‌نویس .NET (Junior/Mid-level)",
+  "company": "معدنی دریابان گوهران",
+  "location": "تهران",
+  "work_type": "تمام وقت",
+  "remote": false,
+  "salary": "توافقی",
+  "skills": [
+   ".NET / .NET Core",
+   "C#",
+   "REST API",
+   "Microsoft SQL Server",
+   "Entity Framework",
+   "Git",
+   "WordPress"
+  ],
+  "posted": "2026-11-30",
+  "url": "https://jobvision.ir/jobs/1634806",
+  "apply_url": "https://jobvision.ir/jobs/1634806",
+  "external": false,
+  "summary": "تیم نرم‌افزار ما مسئولیت طراحی، پیاده‌سازی و نگهداری سیستم‌های یکپارچه سازمانی و اتوماسیون فرآیندها را بر عهده دارد. ما در محیطی منظم و چابک (Agile) فعالیت می‌کنیم و از ابزارهای استاندارد برای مدیریت پروژه استفاده می‌نماییم. اگر به دنبال محیطی هستید که در آن هم با کدهای سمت سرور (.NET) درگیر باشید و هم وب‌سایت‌های سازمانی را توسعه و مدیریت کنید، از شما دعوت می‌کنیم به تیم ما بپیوندید.\nمسئولیت‌ها:\n",
+  "fp": "برنامه نویس .net (junior/mid-level)|معدنی دریابان گوهران",
+  "message_id": 205,
+  "apply_mode": "link",
+  "sent_at": "2026-11-30T11:53+03:30"
+ },
+ {
   "key": "jv-1633975",
   "source": "jobvision",
   "id": "1633975",
