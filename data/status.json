@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-01T15:18:34+03:30",
+ "last_run": "2026-12-02T14:21:47+03:30",
  "mode": "scan",
  "sources": {
   "jobinja": {
@@ -12,21 +12,21 @@
   },
   "jobvision": {
    "ok": true,
-   "listed": 136,
-   "checked": 6,
-   "relevant": 4,
+   "listed": 132,
+   "checked": 8,
+   "relevant": 8,
    "error": null
   },
   "irantalent": {
    "ok": true,
-   "listed": 36,
+   "listed": 35,
    "checked": 0,
    "relevant": 0,
    "error": null
   }
  },
- "relevant": 4,
- "sent": 4,
+ "relevant": 8,
+ "sent": 8,
  "errors": [],
  "auto_apply": {
   "jobinja": false,
